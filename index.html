@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple POS</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="app-title">Simple POS</h1>
+    <span id="env-badge" class="badge">default</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel" id="panel-produk" aria-labelledby="judul-produk">
+      <h2 id="judul-produk">Daftar produk</h2>
+      <form id="form-produk" class="form-baris" autocomplete="off">
+        <label>Nama produk
+          <input type="text" id="input-nama" required maxlength="40">
+        </label>
+        <label>Harga (Rp)
+          <input type="number" id="input-harga" required min="1" step="1">
+        </label>
+        <button type="submit" class="btn btn-utama">Tambah produk</button>
+      </form>
+      <p id="pesan-produk" class="pesan" role="status"></p>
+      <table class="tabel">
+        <thead><tr><th>Kode</th><th>Nama</th><th class="angka">Harga</th><th></th></tr></thead>
+        <tbody id="body-produk"></tbody>
+      </table>
+    </section>
+
+    <section class="panel struk" id="panel-transaksi" aria-labelledby="judul-transaksi">
+      <h2 id="judul-transaksi">Transaksi</h2>
+      <table class="tabel">
+        <thead><tr><th>Item</th><th class="angka">Qty</th><th class="angka">Jumlah</th><th></th></tr></thead>
+        <tbody id="body-keranjang"></tbody>
+      </table>
+      <p id="keranjang-kosong" class="kosong">Keranjang kosong. Pilih produk di sebelah kiri.</p>
+      <dl class="ringkasan">
+        <div><dt>Subtotal</dt><dd id="out-subtotal">Rp0</dd></div>
+        <div><dt>Diskon</dt><dd id="out-diskon">Rp0</dd></div>
+        <div class="total"><dt>Total bayar</dt><dd id="out-total">Rp0</dd></div>
+      </dl>
+      <div class="aksi">
+        <button type="button" id="btn-selesai" class="btn btn-utama">Selesaikan transaksi</button>
+        <button type="button" id="btn-kosongkan" class="btn">Kosongkan</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-riwayat" aria-labelledby="judul-riwayat">
+      <h2 id="judul-riwayat">Laporan transaksi</h2>
+      <p id="out-ringkas-laporan" class="pesan"></p>
+      <table class="tabel">
+        <thead><tr><th>Waktu</th><th class="angka">Subtotal</th><th class="angka">Diskon</th><th class="angka">Total</th></tr></thead>
+        <tbody id="body-riwayat"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="assets/js/util.js"></script>
+  <script src="assets/js/produk.js"></script>
+  <script src="assets/js/diskon.js"></script>
+  <script src="assets/js/transaksi.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
