@@ -1,0 +1,16 @@
+# Rahasia dan konfigurasi lokal (JANGAN di-commit)
+.env
+.env.*
+!.env.example
+config/*.local.js
+secrets.json
+
+# Dependensi dan hasil build
+node_modules/
+dist/
+
+# Log dan berkas sementara
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
