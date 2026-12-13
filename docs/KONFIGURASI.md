@@ -43,5 +43,5 @@ Ubah satu baris di `index.html`:
 
 | Tanggal | Perubahan | Commit |
 |---------|-----------|--------|
-| (isi)   | Membuat config development, testing, production | (isi hash) |
-| (isi)   | Menambah `.gitignore` dan `.env.example`        | (isi hash) |
+| 2026-12-13   | Membuat config development, testing, production | 3db3dd4 |
+| 2026-12-13  | Menambah `.gitignore` dan `.env.example`        | 3db3dd4 |
