@@ -1,0 +1,9 @@
+{
+  "name": "simple-pos",
+  "version": "1.0.0",
+  "description": "Aplikasi kasir sederhana untuk praktikum Version Control dan Configuration Management",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
