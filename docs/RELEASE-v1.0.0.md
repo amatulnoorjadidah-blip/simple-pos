@@ -9,11 +9,11 @@ Rilis pertama aplikasi Simple POS.
 - Tiga konfigurasi: development, testing, production.
 
 ## Perbaikan
-- (isi: bug yang ditemukan lewat pengujian dan cara memperbaikinya)
+- Menghapus sisa tanda konflik Git di `assets/js/diskon.js` yang membuat aplikasi tidak bisa dimuat (commit `5f8042f`).
 
 ## Pengujian
 - Semua test lulus lewat `npm test`.
 
 ## Catatan
 - Dua versi diskon (flat dan bertingkat) digabung lewat penyelesaian merge conflict.
-- Perubahan yang dibatalkan dengan `git revert`: (isi hash dan alasannya).
+- Perubahan batas diskon (`>=` menjadi `>`) dibatalkan dengan `git revert`: commit bug `7a6ed19`, commit revert `c55b473`.

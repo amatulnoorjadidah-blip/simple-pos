@@ -11,9 +11,10 @@ Perintah: `npm test` (Node.js 18 atau lebih baru)
 
 ## Temuan bug
 
+
 | Item | Isi |
 |------|-----|
-| Gejala | (contoh: test T2 gagal, diskon 0 padahal subtotal tepat 100.000) |
-| Penyebab | (contoh: operator `>` seharusnya `>=`) |
-| Perbaikan | (hash commit perbaikan) |
-| Hasil setelah perbaikan | (semua test lulus) |
+| Gejala | Dua test gagal (T2 dan skenario 2): belanja tepat Rp100.000 tidak mendapat diskon (diskon 0, seharusnya 5.000). |
+| Penyebab | Operator `>=` sengaja diubah menjadi `>` pada `hitungDiskon` sebagai bug buatan untuk demonstrasi. |
+| Perbaikan | Dibatalkan dengan `git revert`. Commit bug: `7a6ed19`, commit revert: `c55b473` |
+| Hasil setelah perbaikan | 11 test lulus kembali. |
