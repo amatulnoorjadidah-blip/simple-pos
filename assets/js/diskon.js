@@ -6,7 +6,8 @@
   'use strict';
 
   function hitungDiskon(subtotal) {
-    // TODO: aturan diskon belum diimplementasikan
+    // Versi A: satu aturan, diskon flat 10%
+    if (subtotal >= 100000) return Math.round(subtotal * 0.10);
     return 0;
   }
 
